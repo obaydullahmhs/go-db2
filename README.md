@@ -70,11 +70,7 @@ This driver implements the DRDA (Distributed Relational Database Architecture) p
 
 ## Status
 
-🚧 **Work in Progress** - This is a foundational implementation. Additional features and protocol support are being actively developed.
-
-## License
-
-BSD 3-Clause License (same as go_ibm_db)
+🚧 **Work in Progress** - This is a foundational implementation.
 
 ## Credits
 
